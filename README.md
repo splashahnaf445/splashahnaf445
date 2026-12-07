@@ -32,7 +32,7 @@ Coursework: [JavaFX](https://github.com/splashahnaf445/JavaFX) (OOP and GUI prog
 
 | | |
 |---|---|
-| **Languages** | Python, Java, C++, JavaScript |
+| **Languages** | Python, Java, C++, JavaScript, HTML, CSS |
 | **Web and data** | React, Node.js, MySQL, Django |
 | **Networking** | Cisco Packet Tracer static routing, RIP, OSPF, DHCP, ACLs |
 | **Hardware** | Arduino, ESP32, Raspberry Pi |
